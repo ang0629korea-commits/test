@@ -1,4 +1,4 @@
-# BLBH GitHub Pages 홈페이지
+# ADSMAP GitHub Pages 홈페이지
 
 ## 구성
 - `index.html` : 메인 페이지 구조와 문구
